@@ -1,0 +1,3 @@
+# Tudo que me atravessa
+
+Protótipo estático, responsivo e sem dependências. Abra index.html no navegador. A navegação, busca, categorias e sorteio funcionam localmente. O painel Escritório da autora permite criar, editar, excluir e exportar textos locais usando localStorage. Não é um CMS autenticado; não use como armazenamento único. Os exemplos são explicitamente marcados e desaparecem quando há escritos locais. Para publicar online para todos os leitores, é preciso integrar um CMS ou gerar arquivos de conteúdo a partir dos escritos exportados. O HTML pode ser hospedado em qualquer serviço de hospedagem estática. Nenhum texto literário real da autora foi incluído. A colagem SVG é original e não utiliza fotografia da autora.
